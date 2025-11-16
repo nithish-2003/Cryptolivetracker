@@ -1,4 +1,4 @@
-# 🚀 Cryptolivetracker
+#  Cryptolivetracker
 
 <div align="center">
 
