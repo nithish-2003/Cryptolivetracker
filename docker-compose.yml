@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      CMC_KEY: ${CMC_KEY}
+      DATABASE_URL: sqlite:////data/crypto.db
+    volumes:
+      - ./data:/data
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
