@@ -1,8 +1,8 @@
-# 🚀 CryptoTrack
+# 🚀 Cryptolivetracker
 
 <div align="center">
 
-![CryptoTrack Demo](./cryptolivetracker.gif)
+![Cryptolivetracker Demo](./cryptolivetracker.gif)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115.0-green)
@@ -152,7 +152,7 @@ npm --version
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd cryptotrack
+cd cryptolivetracker
 
 # Set environment variables
 cp .env.example .env
@@ -181,7 +181,7 @@ docker-compose up --build
 ## 📁 Project Structure
 
 ```
-cryptotrack/
+cryptolivetracker/
 ├── 📂 backend/                    # FastAPI Backend
 │   ├── 📄 main.py                 # Main application (247 lines)
 │   ├── 📄 requirements.txt        # Python dependencies
@@ -444,7 +444,7 @@ curl http://localhost:8000/debug
 ```bash
 # Clone repository
 git clone <repository-url>
-cd cryptotrack
+cd cryptolivetracker
 
 # Setup backend
 cd backend
@@ -478,12 +478,10 @@ python start_app.py
 
 <div align="center">
 
-![CryptoTrack Interface](./cryptolivetracker.png)
+![Cryptolivetracker Interface](./cryptolivetracker.png)
 
 **⭐ Star this repository if it helped you!**
 
 Made with ❤️ for the crypto community
 
 </div>
-#   C r y p t o l i v e t r a c k e r  
- 
